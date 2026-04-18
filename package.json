@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "minify": "terser src/slidelo.js -o slidelo.min.js && csso src/slidelo.css -o slidelo.min.css"
+  },
+  "dependencies": {
+    "csso-cli": "^4.0.2",
+    "terser": "^5.46.1"
+  }
+}

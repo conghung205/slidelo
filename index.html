@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="./src/slidelo.css" />
+
+        <style>
+            .slidelo-slide {
+                text-align: center;
+                padding: 30px;
+            }
+            .slide-1 {
+                background: bisque;
+            }
+            .slide-2 {
+                background: blueviolet;
+            }
+            .slide-3 {
+                background: palegreen;
+            }
+            .slide-4 {
+                background: palevioletred;
+            }
+            .slide-5 {
+                background: purple;
+            }
+            .slide-6 {
+                background: green;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="my-slider">
+            <div class="slide-1">Slide 1</div>
+            <div class="slide-2">Slide 2</div>
+            <div class="slide-3">Slide 3</div>
+            <div class="slide-4">Slide 4</div>
+            <div class="slide-5">Slide 5</div>
+            <div class="slide-6">Slide 6</div>
+        </div>
+
+        <!-- <div class="my-controls">
+            <button class="slide-prev">Prev</button>
+            <button class="slide-next">Next</button>
+        </div> -->
+
+        <script src="./src/slidelo.js"></script>
+
+        <script>
+            const mySlider = new Slidelo("#my-slider", {
+                items: 1,
+                loop: true,
+                speed: 300,
+                nav: true,
+                controls: true,
+                autoPlay: true,
+                autoPlayTimeout: 1000,
+                autoPlayHoverPause: false,
+                // controlsText: ["prev", "next"],
+                // prevButton: ".slide-prev",
+                // nextButton: ".slide-next",
+                // slideBy: 2,
+            });
+        </script>
+    </body>
+</html>
